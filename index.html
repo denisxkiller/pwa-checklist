@@ -110,7 +110,7 @@ async function pull() {
       setSync('Загружено из облака ✓', true);
     } else {
       setSync('Синхронизировано ✓', true);
-      doPush();
+  
     }
   } catch (e) {
     setSync('Нет сети — показываю последний сохранённый прогресс', false);
